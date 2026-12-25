@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Effetti Cursore - 36 effetti per il mouse</title>
+<meta name="description" content="Raccolta di 36 effetti per il cursore del mouse, pronti da copiare: HTML, CSS e JS.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1>Effetti Cursore</h1>
+    <p class="subtitle">36 effetti per il cursore del mouse, pronti da copiare e incollare. Fai passare il mouse sulle aree di prova.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="toolbar">
+    <input type="search" id="search" placeholder="Cerca un effetto..." aria-label="Cerca effetto">
+    <div class="filters" id="filters"></div>
+    <label class="toggle">
+      <input type="checkbox" id="effects-toggle" checked>
+      <span>Effetti attivi</span>
+    </label>
+  </section>
+
+  <div id="mobile-warning" class="warning" hidden>
+    <strong>Attenzione:</strong> su telefono e tablet gli effetti del mouse non si vedono, perché non c'è un cursore. Usa un computer con mouse.
+  </div>
+
+  <section id="gallery" class="gallery" aria-live="polite"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Creato per Matthias Dantone · Istituto Tecnico Buonarroti di Trento. Effetti scritti a mano con CSS e JS, senza librerie esterne.</p>
+  </div>
+</footer>
+
+<script src="effects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
